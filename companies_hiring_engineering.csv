@@ -1,0 +1,2000 @@
+Company,Category
+Google,Big Tech / Major Tech
+Alphabet,Big Tech / Major Tech
+Apple,Big Tech / Major Tech
+Microsoft,Big Tech / Major Tech
+Amazon,Big Tech / Major Tech
+Meta,Big Tech / Major Tech
+Netflix,Big Tech / Major Tech
+Nvidia,Big Tech / Major Tech
+Tesla,Big Tech / Major Tech
+IBM,Big Tech / Major Tech
+Intel,Big Tech / Major Tech
+Oracle,Big Tech / Major Tech
+Adobe,Big Tech / Major Tech
+Salesforce,Big Tech / Major Tech
+SAP,Big Tech / Major Tech
+Cisco,Big Tech / Major Tech
+Qualcomm,Big Tech / Major Tech
+Broadcom,Big Tech / Major Tech
+AMD,Big Tech / Major Tech
+Dell Technologies,Big Tech / Major Tech
+HP,Big Tech / Major Tech
+HPE,Big Tech / Major Tech
+Sony,Big Tech / Major Tech
+Samsung Electronics,Big Tech / Major Tech
+LG Electronics,Big Tech / Major Tech
+Panasonic,Big Tech / Major Tech
+Toshiba,Big Tech / Major Tech
+Fujitsu,Big Tech / Major Tech
+NEC,Big Tech / Major Tech
+Texas Instruments,Big Tech / Major Tech
+Micron Technology,Big Tech / Major Tech
+Applied Materials,Big Tech / Major Tech
+Analog Devices,Big Tech / Major Tech
+Marvell Technology,Big Tech / Major Tech
+Lenovo,Big Tech / Major Tech
+Xiaomi,Big Tech / Major Tech
+Huawei,Big Tech / Major Tech
+Tencent,Big Tech / Major Tech
+Alibaba,Big Tech / Major Tech
+Baidu,Big Tech / Major Tech
+ByteDance,Big Tech / Major Tech
+JD.com,Big Tech / Major Tech
+Meituan,Big Tech / Major Tech
+NetEase,Big Tech / Major Tech
+PayPal,Big Tech / Major Tech
+Block,Big Tech / Major Tech
+Intuit,Big Tech / Major Tech
+Workday,Big Tech / Major Tech
+ServiceNow,Big Tech / Major Tech
+Snowflake,Big Tech / Major Tech
+Palantir Technologies,Big Tech / Major Tech
+Datadog,Big Tech / Major Tech
+Atlassian,Big Tech / Major Tech
+Shopify,Big Tech / Major Tech
+Spotify,Big Tech / Major Tech
+Uber,Big Tech / Major Tech
+Lyft,Big Tech / Major Tech
+Airbnb,Big Tech / Major Tech
+DoorDash,Big Tech / Major Tech
+Pinterest,Big Tech / Major Tech
+Snap,Big Tech / Major Tech
+Twitter,Big Tech / Major Tech
+X,Big Tech / Major Tech
+Zoom Video Communications,Big Tech / Major Tech
+Dropbox,Big Tech / Major Tech
+Box,Big Tech / Major Tech
+Slack,Big Tech / Major Tech
+Twilio,Big Tech / Major Tech
+Okta,Big Tech / Major Tech
+Cloudflare,Big Tech / Major Tech
+MongoDB,Big Tech / Major Tech
+Elastic,Big Tech / Major Tech
+VMware,Big Tech / Major Tech
+Citrix,Big Tech / Major Tech
+Autodesk,Big Tech / Major Tech
+Ansys,Big Tech / Major Tech
+Cadence Design Systems,Big Tech / Major Tech
+Synopsys,Big Tech / Major Tech
+Akamai Technologies,Big Tech / Major Tech
+Arista Networks,Big Tech / Major Tech
+Juniper Networks,Big Tech / Major Tech
+NetApp,Big Tech / Major Tech
+Western Digital,Big Tech / Major Tech
+Seagate Technology,Big Tech / Major Tech
+Logitech,Big Tech / Major Tech
+Garmin,Big Tech / Major Tech
+GoPro,Big Tech / Major Tech
+Roku,Big Tech / Major Tech
+Sonos,Big Tech / Major Tech
+Fitbit,Big Tech / Major Tech
+Corsair Gaming,Big Tech / Major Tech
+Yandex,Big Tech / Major Tech
+Naver,Big Tech / Major Tech
+Kakao,Big Tech / Major Tech
+Rakuten,Big Tech / Major Tech
+LINE,Big Tech / Major Tech
+Mercari,Big Tech / Major Tech
+SoftBank,Big Tech / Major Tech
+Grab,Big Tech / Major Tech
+Sea Limited,Big Tech / Major Tech
+GoTo Group,Big Tech / Major Tech
+HubSpot,SaaS / Cloud Software
+Zendesk,SaaS / Cloud Software
+Freshworks,SaaS / Cloud Software
+Asana,SaaS / Cloud Software
+Monday.com,SaaS / Cloud Software
+Smartsheet,SaaS / Cloud Software
+Notion,SaaS / Cloud Software
+Airtable,SaaS / Cloud Software
+Coda,SaaS / Cloud Software
+DocuSign,SaaS / Cloud Software
+Dropbox Sign,SaaS / Cloud Software
+Bill.com,SaaS / Cloud Software
+Coupa,SaaS / Cloud Software
+Anaplan,SaaS / Cloud Software
+Zuora,SaaS / Cloud Software
+Avalara,SaaS / Cloud Software
+Paycom,SaaS / Cloud Software
+Paylocity,SaaS / Cloud Software
+Paychex,SaaS / Cloud Software
+ADP,SaaS / Cloud Software
+Workhuman,SaaS / Cloud Software
+Gusto,SaaS / Cloud Software
+Rippling,SaaS / Cloud Software
+Deel,SaaS / Cloud Software
+BambooHR,SaaS / Cloud Software
+Greenhouse Software,SaaS / Cloud Software
+Lever,SaaS / Cloud Software
+Lattice,SaaS / Cloud Software
+Culture Amp,SaaS / Cloud Software
+Confluent,SaaS / Cloud Software
+HashiCorp,SaaS / Cloud Software
+GitLab,SaaS / Cloud Software
+GitHub,SaaS / Cloud Software
+JFrog,SaaS / Cloud Software
+Sentry,SaaS / Cloud Software
+LaunchDarkly,SaaS / Cloud Software
+PagerDuty,SaaS / Cloud Software
+Sumo Logic,SaaS / Cloud Software
+New Relic,SaaS / Cloud Software
+Dynatrace,SaaS / Cloud Software
+AppDynamics,SaaS / Cloud Software
+Splunk,SaaS / Cloud Software
+Grafana Labs,SaaS / Cloud Software
+Honeycomb,SaaS / Cloud Software
+Segment,SaaS / Cloud Software
+Amplitude,SaaS / Cloud Software
+Mixpanel,SaaS / Cloud Software
+Heap,SaaS / Cloud Software
+Pendo,SaaS / Cloud Software
+FullStory,SaaS / Cloud Software
+Hotjar,SaaS / Cloud Software
+DigitalOcean,SaaS / Cloud Software
+Linode,SaaS / Cloud Software
+Vultr,SaaS / Cloud Software
+Fastly,SaaS / Cloud Software
+Netlify,SaaS / Cloud Software
+Vercel,SaaS / Cloud Software
+Render,SaaS / Cloud Software
+Heroku,SaaS / Cloud Software
+Twilio Segment,SaaS / Cloud Software
+SendGrid,SaaS / Cloud Software
+Mailchimp,SaaS / Cloud Software
+Klaviyo,SaaS / Cloud Software
+Braze,SaaS / Cloud Software
+Iterable,SaaS / Cloud Software
+Customer.io,SaaS / Cloud Software
+Zapier,SaaS / Cloud Software
+Workato,SaaS / Cloud Software
+Tray.io,SaaS / Cloud Software
+MuleSoft,SaaS / Cloud Software
+Boomi,SaaS / Cloud Software
+Celigo,SaaS / Cloud Software
+Gong,SaaS / Cloud Software
+Chorus.ai,SaaS / Cloud Software
+Outreach,SaaS / Cloud Software
+Salesloft,SaaS / Cloud Software
+Apollo.io,SaaS / Cloud Software
+ZoomInfo,SaaS / Cloud Software
+Clari,SaaS / Cloud Software
+Procore,SaaS / Cloud Software
+Bentley Systems,SaaS / Cloud Software
+PTC,SaaS / Cloud Software
+Aveva,SaaS / Cloud Software
+Unity Technologies,SaaS / Cloud Software
+Epic Games,SaaS / Cloud Software
+Bill Holdings,SaaS / Cloud Software
+Toast,SaaS / Cloud Software
+Lightspeed Commerce,SaaS / Cloud Software
+Squarespace,SaaS / Cloud Software
+Wix,SaaS / Cloud Software
+GoDaddy,SaaS / Cloud Software
+Sprinklr,SaaS / Cloud Software
+Sprout Social,SaaS / Cloud Software
+Hootsuite,SaaS / Cloud Software
+Buffer,SaaS / Cloud Software
+DocuWare,SaaS / Cloud Software
+Nintex,SaaS / Cloud Software
+UiPath,SaaS / Cloud Software
+Automation Anywhere,SaaS / Cloud Software
+Blue Prism,SaaS / Cloud Software
+Veeva Systems,SaaS / Cloud Software
+nCino,SaaS / Cloud Software
+Q2 Holdings,SaaS / Cloud Software
+Guidewire Software,SaaS / Cloud Software
+Duck Creek Technologies,SaaS / Cloud Software
+SimilarWeb,SaaS / Cloud Software
+Semrush,SaaS / Cloud Software
+Ahrefs,SaaS / Cloud Software
+Moz,SaaS / Cloud Software
+ClickUp,SaaS / Cloud Software
+Wrike,SaaS / Cloud Software
+Teamwork,SaaS / Cloud Software
+Basecamp,SaaS / Cloud Software
+Calendly,SaaS / Cloud Software
+Loom,SaaS / Cloud Software
+Miro,SaaS / Cloud Software
+Mural,SaaS / Cloud Software
+Figma,SaaS / Cloud Software
+InVision,SaaS / Cloud Software
+Canva,SaaS / Cloud Software
+Postman,SaaS / Cloud Software
+Kong,SaaS / Cloud Software
+Tyk,SaaS / Cloud Software
+RapidAPI,SaaS / Cloud Software
+Algolia,SaaS / Cloud Software
+Meilisearch,SaaS / Cloud Software
+Typesense,SaaS / Cloud Software
+OpenAI,AI / ML
+Anthropic,AI / ML
+Google DeepMind,AI / ML
+Mistral AI,AI / ML
+Cohere,AI / ML
+Hugging Face,AI / ML
+Stability AI,AI / ML
+Inflection AI,AI / ML
+Character.AI,AI / ML
+Perplexity AI,AI / ML
+Adept AI,AI / ML
+Runway,AI / ML
+Midjourney,AI / ML
+Synthesia,AI / ML
+Scale AI,AI / ML
+Labelbox,AI / ML
+Snorkel AI,AI / ML
+SambaNova Systems,AI / ML
+Cerebras Systems,AI / ML
+Graphcore,AI / ML
+Groq,AI / ML
+Together AI,AI / ML
+Fireworks AI,AI / ML
+Anyscale,AI / ML
+Modal Labs,AI / ML
+Replicate,AI / ML
+Baseten,AI / ML
+OctoML,AI / ML
+Weights & Biases,AI / ML
+Comet ML,AI / ML
+Arize AI,AI / ML
+Fiddler AI,AI / ML
+WhyLabs,AI / ML
+Galileo,AI / ML
+Pinecone,AI / ML
+Weaviate,AI / ML
+Chroma,AI / ML
+Qdrant,AI / ML
+Milvus,AI / ML
+LanceDB,AI / ML
+LangChain,AI / ML
+LlamaIndex,AI / ML
+Vectara,AI / ML
+Glean,AI / ML
+DataRobot,AI / ML
+H2O.ai,AI / ML
+Dataiku,AI / ML
+Domino Data Lab,AI / ML
+C3.ai,AI / ML
+Databricks,AI / ML
+Tecton,AI / ML
+Hopsworks,AI / ML
+Featureform,AI / ML
+Jasper,AI / ML
+Copy.ai,AI / ML
+Writer,AI / ML
+Typeface,AI / ML
+Tome,AI / ML
+Gamma,AI / ML
+ElevenLabs,AI / ML
+Resemble AI,AI / ML
+Descript,AI / ML
+AssemblyAI,AI / ML
+Deepgram,AI / ML
+Speechmatics,AI / ML
+Clarifai,AI / ML
+Roboflow,AI / ML
+V7,AI / ML
+Encord,AI / ML
+SuperAnnotate,AI / ML
+Cresta,AI / ML
+Observe.AI,AI / ML
+Cognigy,AI / ML
+Ada,AI / ML
+Forethought,AI / ML
+Harvey,AI / ML
+Hebbia,AI / ML
+EvenUp,AI / ML
+Casetext,AI / ML
+Abridge,AI / ML
+Nuance Communications,AI / ML
+Suki AI,AI / ML
+Nabla,AI / ML
+Tempus,AI / ML
+PathAI,AI / ML
+Paige,AI / ML
+Owkin,AI / ML
+Recursion Pharmaceuticals,AI / ML
+Insitro,AI / ML
+Hippocratic AI,AI / ML
+Ambience Healthcare,AI / ML
+Cohere Health,AI / ML
+Mosaic ML,AI / ML
+Lightning AI,AI / ML
+Modular,AI / ML
+Tenstorrent,AI / ML
+Etched,AI / ML
+d-Matrix,AI / ML
+xAI,AI / ML
+Imbue,AI / ML
+Magic,AI / ML
+Cognition AI,AI / ML
+Poolside,AI / ML
+Augment,AI / ML
+Codeium,AI / ML
+Tabnine,AI / ML
+Sourcegraph,AI / ML
+Mem,AI / ML
+Rewind AI,AI / ML
+Humane,AI / ML
+Rabbit,AI / ML
+Lambda,AI / ML
+CoreWeave,AI / ML
+Crusoe Energy,AI / ML
+Vast.ai,AI / ML
+Aleph Alpha,AI / ML
+DeepL,AI / ML
+ContextualAI,AI / ML
+Reka AI,AI / ML
+AI21 Labs,AI / ML
+Twelve Labs,AI / ML
+Pika,AI / ML
+Luma AI,AI / ML
+Genmo,AI / ML
+Ideogram,AI / ML
+Leonardo.AI,AI / ML
+Cradle,AI / ML
+Genesis Therapeutics,AI / ML
+Iambic Therapeutics,AI / ML
+You.com,AI / ML
+Phind,AI / ML
+Speak,AI / ML
+Sana Labs,AI / ML
+Multiverse,AI / ML
+PolyAI,AI / ML
+Parloa,AI / ML
+Sierra,AI / ML
+Decagon,AI / ML
+Unstructured,AI / ML
+Reducto,AI / ML
+Distyl AI,AI / ML
+Writer AI,AI / ML
+Stripe,Fintech
+Plaid,Fintech
+Adyen,Fintech
+Klarna,Fintech
+Affirm,Fintech
+Afterpay,Fintech
+Marqeta,Fintech
+Brex,Fintech
+Ramp,Fintech
+Mercury,Fintech
+Bill,Fintech
+Chime,Fintech
+Revolut,Fintech
+N26,Fintech
+Monzo,Fintech
+Starling Bank,Fintech
+Nubank,Fintech
+Wise,Fintech
+Remitly,Fintech
+Payoneer,Fintech
+Robinhood,Fintech
+SoFi,Fintech
+Coinbase,Fintech
+Kraken,Fintech
+Gemini,Fintech
+Circle,Fintech
+Ripple,Fintech
+Chainalysis,Fintech
+Fireblocks,Fintech
+Modern Treasury,Fintech
+Checkout.com,Fintech
+Rapyd,Fintech
+Nium,Fintech
+Airwallex,Fintech
+Square,Fintech
+Clover,Fintech
+Lightspeed,Fintech
+Carta,Fintech
+AngelList,Fintech
+Pitchbook,Fintech
+Addepar,Fintech
+Bloomberg,Fintech
+FactSet,Fintech
+Morningstar,Fintech
+S&P Global,Fintech
+Moody's,Fintech
+FIS,Fintech
+Fiserv,Fintech
+Global Payments,Fintech
+Jack Henry,Fintech
+Temenos,Fintech
+Finastra,Fintech
+Credit Karma,Fintech
+NerdWallet,Fintech
+Dave,Fintech
+MoneyLion,Fintech
+Varo,Fintech
+Current,Fintech
+Upstart,Fintech
+LendingClub,Fintech
+Avant,Fintech
+Kabbage,Fintech
+Bolt,Fintech
+Fast,Fintech
+Wealthfront,Fintech
+Betterment,Fintech
+Acorns,Fintech
+Stash,Fintech
+Public.com,Fintech
+eToro,Fintech
+Webull,Fintech
+TransferWise,Fintech
+Zelle,Fintech
+Venmo,Fintech
+Cash App,Fintech
+Razorpay,Fintech
+PhonePe,Fintech
+Paytm,Fintech
+CRED,Fintech
+Zerodha,Fintech
+Groww,Fintech
+Pine Labs,Fintech
+BharatPe,Fintech
+Slice,Fintech
+PolicyBazaar,Fintech
+Acko,Fintech
+Digit Insurance,Fintech
+Lemonade,Fintech
+Root Insurance,Fintech
+Hippo,Fintech
+Next Insurance,Fintech
+Metromile,Fintech
+Justworks,Fintech
+Tipalti,Fintech
+Melio,Fintech
+Routable,Fintech
+Flywire,Fintech
+Paddle,Fintech
+Lemon Squeezy,Fintech
+Petal,Fintech
+Greenlight,Fintech
+Step,Fintech
+Sezzle,Fintech
+Zip,Fintech
+GoCardless,Fintech
+TrueLayer,Fintech
+Tink,Fintech
+Yapily,Fintech
+Wealthsimple,Fintech
+KOHO,Fintech
+Pagaya,Fintech
+Bilt Rewards,Fintech
+M1 Finance,Fintech
+Titan,Fintech
+Frec,Fintech
+CrowdStrike,Cybersecurity
+Palo Alto Networks,Cybersecurity
+Fortinet,Cybersecurity
+Zscaler,Cybersecurity
+SailPoint,Cybersecurity
+CyberArk,Cybersecurity
+Check Point Software,Cybersecurity
+Trend Micro,Cybersecurity
+McAfee,Cybersecurity
+Norton,Cybersecurity
+Gen Digital,Cybersecurity
+Sophos,Cybersecurity
+Bitdefender,Cybersecurity
+Kaspersky,Cybersecurity
+ESET,Cybersecurity
+Malwarebytes,Cybersecurity
+SentinelOne,Cybersecurity
+Cybereason,Cybersecurity
+Tanium,Cybersecurity
+Carbon Black,Cybersecurity
+Cylance,Cybersecurity
+Rapid7,Cybersecurity
+Tenable,Cybersecurity
+Qualys,Cybersecurity
+Snyk,Cybersecurity
+Veracode,Cybersecurity
+Checkmarx,Cybersecurity
+Sonatype,Cybersecurity
+GitGuardian,Cybersecurity
+Semgrep,Cybersecurity
+Wiz,Cybersecurity
+Orca Security,Cybersecurity
+Lacework,Cybersecurity
+Aqua Security,Cybersecurity
+Sysdig,Cybersecurity
+Prisma Cloud,Cybersecurity
+Akamai,Cybersecurity
+Imperva,Cybersecurity
+F5,Cybersecurity
+Radware,Cybersecurity
+Darktrace,Cybersecurity
+Vectra AI,Cybersecurity
+ExtraHop,Cybersecurity
+Corelight,Cybersecurity
+Abnormal Security,Cybersecurity
+Proofpoint,Cybersecurity
+Mimecast,Cybersecurity
+Tessian,Cybersecurity
+KnowBe4,Cybersecurity
+Cofense,Cybersecurity
+1Password,Cybersecurity
+Dashlane,Cybersecurity
+Bitwarden,Cybersecurity
+LastPass,Cybersecurity
+Keeper Security,Cybersecurity
+Auth0,Cybersecurity
+Ping Identity,Cybersecurity
+ForgeRock,Cybersecurity
+Duo Security,Cybersecurity
+Yubico,Cybersecurity
+Recorded Future,Cybersecurity
+Mandiant,Cybersecurity
+FireEye,Cybersecurity
+BeyondTrust,Cybersecurity
+Delinea,Cybersecurity
+Netskope,Cybersecurity
+Lookout,Cybersecurity
+iboss,Cybersecurity
+Arctic Wolf,Cybersecurity
+Expel,Cybersecurity
+Huntress,Cybersecurity
+Cybsafe,Cybersecurity
+Cobalt,Cybersecurity
+HackerOne,Cybersecurity
+Bugcrowd,Cybersecurity
+Synack,Cybersecurity
+Illumio,Cybersecurity
+Guardicore,Cybersecurity
+SecurityScorecard,Cybersecurity
+BitSight,Cybersecurity
+UpGuard,Cybersecurity
+Censys,Cybersecurity
+Shodan,Cybersecurity
+GreyNoise,Cybersecurity
+Axonius,Cybersecurity
+JumpCloud,Cybersecurity
+Island,Cybersecurity
+Talon Cyber Security,Cybersecurity
+Material Security,Cybersecurity
+Sublime Security,Cybersecurity
+Chainguard,Cybersecurity
+Endor Labs,Cybersecurity
+Cado Security,Cybersecurity
+Cyera,Cybersecurity
+Dig Security,Cybersecurity
+Laminar,Cybersecurity
+Bitbucket,Developer Tools / Infra
+JetBrains,Developer Tools / Infra
+Replit,Developer Tools / Infra
+CodeSandbox,Developer Tools / Infra
+StackBlitz,Developer Tools / Infra
+Gitpod,Developer Tools / Infra
+Docker,Developer Tools / Infra
+Kubernetes,Developer Tools / Infra
+Rancher,Developer Tools / Infra
+Mirantis,Developer Tools / Infra
+Portainer,Developer Tools / Infra
+Pulumi,Developer Tools / Infra
+Spacelift,Developer Tools / Infra
+env0,Developer Tools / Infra
+CircleCI,Developer Tools / Infra
+Travis CI,Developer Tools / Infra
+Buildkite,Developer Tools / Infra
+Harness,Developer Tools / Infra
+Codefresh,Developer Tools / Infra
+Jenkins,Developer Tools / Infra
+Rollbar,Developer Tools / Infra
+Bugsnag,Developer Tools / Infra
+Raygun,Developer Tools / Infra
+Split.io,Developer Tools / Infra
+Statsig,Developer Tools / Infra
+Flagsmith,Developer Tools / Infra
+Unleash,Developer Tools / Infra
+Insomnia,Developer Tools / Infra
+Hoppscotch,Developer Tools / Infra
+Stoplight,Developer Tools / Infra
+Redis,Developer Tools / Infra
+Couchbase,Developer Tools / Infra
+DataStax,Developer Tools / Infra
+ScyllaDB,Developer Tools / Infra
+Cockroach Labs,Developer Tools / Infra
+YugabyteDB,Developer Tools / Infra
+PlanetScale,Developer Tools / Infra
+Neon,Developer Tools / Infra
+Supabase,Developer Tools / Infra
+Firebase,Developer Tools / Infra
+Fauna,Developer Tools / Infra
+OpenSearch,Developer Tools / Infra
+Redpanda,Developer Tools / Infra
+StreamNative,Developer Tools / Infra
+Timescale,Developer Tools / Infra
+InfluxData,Developer Tools / Infra
+QuestDB,Developer Tools / Infra
+ClickHouse,Developer Tools / Infra
+Imply,Developer Tools / Infra
+StarTree,Developer Tools / Infra
+dbt Labs,Developer Tools / Infra
+Fivetran,Developer Tools / Infra
+Airbyte,Developer Tools / Infra
+Matillion,Developer Tools / Infra
+Hevo Data,Developer Tools / Infra
+Census,Developer Tools / Infra
+Hightouch,Developer Tools / Infra
+Prefect,Developer Tools / Infra
+Dagster,Developer Tools / Infra
+Astronomer,Developer Tools / Infra
+Temporal Technologies,Developer Tools / Infra
+Inngest,Developer Tools / Infra
+Trigger.dev,Developer Tools / Infra
+Prometheus,Developer Tools / Infra
+Chronosphere,Developer Tools / Infra
+Tailscale,Developer Tools / Infra
+Teleport,Developer Tools / Infra
+Boundary,Developer Tools / Infra
+ngrok,Developer Tools / Infra
+Railway,Developer Tools / Infra
+Fly.io,Developer Tools / Infra
+Koyeb,Developer Tools / Infra
+Turso,Developer Tools / Infra
+Deno,Developer Tools / Infra
+Bun,Developer Tools / Infra
+Nx,Developer Tools / Infra
+Turborepo,Developer Tools / Infra
+Moon,Developer Tools / Infra
+Warp,Developer Tools / Infra
+Fig,Developer Tools / Infra
+Linear,Developer Tools / Infra
+Height,Developer Tools / Infra
+Shortcut,Developer Tools / Infra
+Raycast,Developer Tools / Infra
+Retool,Developer Tools / Infra
+Appsmith,Developer Tools / Infra
+Budibase,Developer Tools / Infra
+ToolJet,Developer Tools / Infra
+WorkOS,Developer Tools / Infra
+Clerk,Developer Tools / Infra
+Stytch,Developer Tools / Infra
+Frontegg,Developer Tools / Infra
+SuperTokens,Developer Tools / Infra
+Resend,Developer Tools / Infra
+Postmark,Developer Tools / Infra
+Knock,Developer Tools / Infra
+Courier,Developer Tools / Infra
+Liveblocks,Developer Tools / Infra
+Ably,Developer Tools / Infra
+PubNub,Developer Tools / Infra
+Daily.co,Developer Tools / Infra
+Agora,Developer Tools / Infra
+LiveKit,Developer Tools / Infra
+Mux,Developer Tools / Infra
+Cloudinary,Developer Tools / Infra
+imgix,Developer Tools / Infra
+Bytescale,Developer Tools / Infra
+Stream,Developer Tools / Infra
+GetStream,Developer Tools / Infra
+Amazon Web Services,Cloud / Data
+Microsoft Azure,Cloud / Data
+Google Cloud,Cloud / Data
+IBM Cloud,Cloud / Data
+Oracle Cloud,Cloud / Data
+Alibaba Cloud,Cloud / Data
+Tencent Cloud,Cloud / Data
+Huawei Cloud,Cloud / Data
+OVHcloud,Cloud / Data
+Hetzner,Cloud / Data
+Scaleway,Cloud / Data
+Equinix,Cloud / Data
+Digital Realty,Cloud / Data
+Lambda Labs,Cloud / Data
+Paperspace,Cloud / Data
+Cloudera,Cloud / Data
+Hortonworks,Cloud / Data
+MapR,Cloud / Data
+Teradata,Cloud / Data
+Vertica,Cloud / Data
+Greenplum,Cloud / Data
+Starburst,Cloud / Data
+Dremio,Cloud / Data
+Trino,Cloud / Data
+Firebolt,Cloud / Data
+MotherDuck,Cloud / Data
+Collibra,Cloud / Data
+Alation,Cloud / Data
+Atlan,Cloud / Data
+data.world,Cloud / Data
+Monte Carlo,Cloud / Data
+Immuta,Cloud / Data
+Privacera,Cloud / Data
+BigID,Cloud / Data
+OneTrust,Cloud / Data
+RudderStack,Cloud / Data
+Snowplow,Cloud / Data
+Acceldata,Cloud / Data
+Bigeye,Cloud / Data
+Soda,Cloud / Data
+Estuary,Cloud / Data
+Decodable,Cloud / Data
+Materialize,Cloud / Data
+RisingWave,Cloud / Data
+Electronic Arts,Gaming
+Activision Blizzard,Gaming
+Take-Two Interactive,Gaming
+Rockstar Games,Gaming
+Ubisoft,Gaming
+Valve,Gaming
+Riot Games,Gaming
+Bungie,Gaming
+Blizzard Entertainment,Gaming
+Nintendo,Gaming
+Sony Interactive Entertainment,Gaming
+Xbox Game Studios,Gaming
+Roblox,Gaming
+Zynga,Gaming
+Supercell,Gaming
+King,Gaming
+Playtika,Gaming
+Scopely,Gaming
+Niantic,Gaming
+Discord,Gaming
+Twitch,Gaming
+Square Enix,Gaming
+Capcom,Gaming
+Bandai Namco,Gaming
+Sega,Gaming
+Konami,Gaming
+Koei Tecmo,Gaming
+FromSoftware,Gaming
+CD Projekt,Gaming
+Embracer Group,Gaming
+Paradox Interactive,Gaming
+Remedy Entertainment,Gaming
+Larian Studios,Gaming
+Hello Games,Gaming
+NetEase Games,Gaming
+miHoYo,Gaming
+Krafton,Gaming
+Nexon,Gaming
+Netmarble,Gaming
+Pearl Abyss,Gaming
+Smilegate,Gaming
+NCSoft,Gaming
+Garena,Gaming
+Devolver Digital,Gaming
+Annapurna Interactive,Gaming
+Skillz,Gaming
+DraftKings,Gaming
+FanDuel,Gaming
+Improbable,Gaming
+Mythical Games,Gaming
+Sky Mavis,Gaming
+Immutable,Gaming
+Dapper Labs,Gaming
+TSMC,Semiconductors / Hardware
+ASML,Semiconductors / Hardware
+Lam Research,Semiconductors / Hardware
+KLA Corporation,Semiconductors / Hardware
+Tokyo Electron,Semiconductors / Hardware
+MediaTek,Semiconductors / Hardware
+NXP Semiconductors,Semiconductors / Hardware
+Infineon Technologies,Semiconductors / Hardware
+STMicroelectronics,Semiconductors / Hardware
+Renesas Electronics,Semiconductors / Hardware
+Microchip Technology,Semiconductors / Hardware
+ON Semiconductor,Semiconductors / Hardware
+SK Hynix,Semiconductors / Hardware
+Kioxia,Semiconductors / Hardware
+Arm,Semiconductors / Hardware
+SiFive,Semiconductors / Hardware
+Imagination Technologies,Semiconductors / Hardware
+GlobalFoundries,Semiconductors / Hardware
+UMC,Semiconductors / Hardware
+Skyworks Solutions,Semiconductors / Hardware
+Qorvo,Semiconductors / Hardware
+Cirrus Logic,Semiconductors / Hardware
+Lattice Semiconductor,Semiconductors / Hardware
+Wolfspeed,Semiconductors / Hardware
+Power Integrations,Semiconductors / Hardware
+Allegro MicroSystems,Semiconductors / Hardware
+Ambarella,Semiconductors / Hardware
+Astera Labs,Semiconductors / Hardware
+Credo,Semiconductors / Hardware
+Hailo,Semiconductors / Hardware
+Mythic,Semiconductors / Hardware
+SiMa.ai,Semiconductors / Hardware
+EdgeQ,Semiconductors / Hardware
+Ayar Labs,Semiconductors / Hardware
+Lightmatter,Semiconductors / Hardware
+Synaptics,Semiconductors / Hardware
+Silicon Labs,Semiconductors / Hardware
+Corning,Semiconductors / Hardware
+II-VI,Semiconductors / Hardware
+Coherent,Semiconductors / Hardware
+Keysight Technologies,Semiconductors / Hardware
+Teradyne,Semiconductors / Hardware
+Advantest,Semiconductors / Hardware
+Flex,Semiconductors / Hardware
+Jabil,Semiconductors / Hardware
+Foxconn,Semiconductors / Hardware
+Pegatron,Semiconductors / Hardware
+Wistron,Semiconductors / Hardware
+Anduril Industries,Semiconductors / Hardware
+Skydio,Semiconductors / Hardware
+DJI,Semiconductors / Hardware
+Raspberry Pi,Semiconductors / Hardware
+Arduino,Semiconductors / Hardware
+eBay,E-commerce / Marketplaces
+Etsy,E-commerce / Marketplaces
+Walmart,E-commerce / Marketplaces
+Wayfair,E-commerce / Marketplaces
+Chewy,E-commerce / Marketplaces
+Overstock,E-commerce / Marketplaces
+Mercado Libre,E-commerce / Marketplaces
+Coupang,E-commerce / Marketplaces
+Shopee,E-commerce / Marketplaces
+Lazada,E-commerce / Marketplaces
+Flipkart,E-commerce / Marketplaces
+Myntra,E-commerce / Marketplaces
+Meesho,E-commerce / Marketplaces
+Nykaa,E-commerce / Marketplaces
+Zalando,E-commerce / Marketplaces
+ASOS,E-commerce / Marketplaces
+Boohoo,E-commerce / Marketplaces
+Farfetch,E-commerce / Marketplaces
+Instacart,E-commerce / Marketplaces
+Gopuff,E-commerce / Marketplaces
+Getir,E-commerce / Marketplaces
+Gorillas,E-commerce / Marketplaces
+Uber Eats,E-commerce / Marketplaces
+Grubhub,E-commerce / Marketplaces
+Deliveroo,E-commerce / Marketplaces
+Just Eat Takeaway,E-commerce / Marketplaces
+Zomato,E-commerce / Marketplaces
+Swiggy,E-commerce / Marketplaces
+StockX,E-commerce / Marketplaces
+GOAT,E-commerce / Marketplaces
+Poshmark,E-commerce / Marketplaces
+ThredUp,E-commerce / Marketplaces
+Depop,E-commerce / Marketplaces
+Vinted,E-commerce / Marketplaces
+The RealReal,E-commerce / Marketplaces
+Faire,E-commerce / Marketplaces
+Ankorstore,E-commerce / Marketplaces
+Wish,E-commerce / Marketplaces
+Temu,E-commerce / Marketplaces
+Shein,E-commerce / Marketplaces
+Carvana,E-commerce / Marketplaces
+Vroom,E-commerce / Marketplaces
+CarMax,E-commerce / Marketplaces
+Cars.com,E-commerce / Marketplaces
+Turo,E-commerce / Marketplaces
+Getaround,E-commerce / Marketplaces
+Reverb,E-commerce / Marketplaces
+Discogs,E-commerce / Marketplaces
+1stDibs,E-commerce / Marketplaces
+Chairish,E-commerce / Marketplaces
+Thrasio,E-commerce / Marketplaces
+Perch,E-commerce / Marketplaces
+Grover,E-commerce / Marketplaces
+Whatnot,E-commerce / Marketplaces
+Carousell,E-commerce / Marketplaces
+OfferUp,E-commerce / Marketplaces
+Epic Systems,Healthtech / Biotech
+Cerner,Healthtech / Biotech
+Oracle Health,Healthtech / Biotech
+athenahealth,Healthtech / Biotech
+Teladoc Health,Healthtech / Biotech
+Amwell,Healthtech / Biotech
+Doximity,Healthtech / Biotech
+Doctolib,Healthtech / Biotech
+Oscar Health,Healthtech / Biotech
+Clover Health,Healthtech / Biotech
+Bright Health,Healthtech / Biotech
+Devoted Health,Healthtech / Biotech
+Ro,Healthtech / Biotech
+Hims & Hers,Healthtech / Biotech
+Cerebral,Healthtech / Biotech
+Lemonaid Health,Healthtech / Biotech
+Komodo Health,Healthtech / Biotech
+Flatiron Health,Healthtech / Biotech
+Health Catalyst,Healthtech / Biotech
+Cedar,Healthtech / Biotech
+Olive,Healthtech / Biotech
+Notable Health,Healthtech / Biotech
+Color Health,Healthtech / Biotech
+GRAIL,Healthtech / Biotech
+Guardant Health,Healthtech / Biotech
+Natera,Healthtech / Biotech
+Invitae,Healthtech / Biotech
+23andMe,Healthtech / Biotech
+Illumina,Healthtech / Biotech
+Pacific Biosciences,Healthtech / Biotech
+Oxford Nanopore,Healthtech / Biotech
+10x Genomics,Healthtech / Biotech
+Moderna,Healthtech / Biotech
+BioNTech,Healthtech / Biotech
+Ginkgo Bioworks,Healthtech / Biotech
+Zymergen,Healthtech / Biotech
+Mammoth Biosciences,Healthtech / Biotech
+Benchling,Healthtech / Biotech
+Relay Therapeutics,Healthtech / Biotech
+Verily,Healthtech / Biotech
+Calico,Healthtech / Biotech
+Carbon Health,Healthtech / Biotech
+Forward,Healthtech / Biotech
+One Medical,Healthtech / Biotech
+Maven Clinic,Healthtech / Biotech
+Tia,Healthtech / Biotech
+Kindbody,Healthtech / Biotech
+Carrot Fertility,Healthtech / Biotech
+Progyny,Healthtech / Biotech
+Headspace,Healthtech / Biotech
+Calm,Healthtech / Biotech
+Lyra Health,Healthtech / Biotech
+Spring Health,Healthtech / Biotech
+Modern Health,Healthtech / Biotech
+Ginger,Healthtech / Biotech
+Omada Health,Healthtech / Biotech
+Livongo,Healthtech / Biotech
+Hinge Health,Healthtech / Biotech
+Sword Health,Healthtech / Biotech
+Capsule,Healthtech / Biotech
+PillPack,Healthtech / Biotech
+Truepill,Healthtech / Biotech
+Alto Pharmacy,Healthtech / Biotech
+Dexcom,Healthtech / Biotech
+Insulet,Healthtech / Biotech
+Tandem Diabetes Care,Healthtech / Biotech
+iRhythm,Healthtech / Biotech
+AliveCor,Healthtech / Biotech
+Withings,Healthtech / Biotech
+Butterfly Network,Healthtech / Biotech
+Caption Health,Healthtech / Biotech
+Cricket Health,Healthtech / Biotech
+Strive Health,Healthtech / Biotech
+Cityblock Health,Healthtech / Biotech
+Aledade,Healthtech / Biotech
+Privia Health,Healthtech / Biotech
+Datavant,Healthtech / Biotech
+Rivian,Mobility / Autonomous / Aerospace
+Lucid Motors,Mobility / Autonomous / Aerospace
+Fisker,Mobility / Autonomous / Aerospace
+Polestar,Mobility / Autonomous / Aerospace
+NIO,Mobility / Autonomous / Aerospace
+XPeng,Mobility / Autonomous / Aerospace
+Li Auto,Mobility / Autonomous / Aerospace
+BYD,Mobility / Autonomous / Aerospace
+Waymo,Mobility / Autonomous / Aerospace
+Cruise,Mobility / Autonomous / Aerospace
+Aurora Innovation,Mobility / Autonomous / Aerospace
+Zoox,Mobility / Autonomous / Aerospace
+Motional,Mobility / Autonomous / Aerospace
+Nuro,Mobility / Autonomous / Aerospace
+Wayve,Mobility / Autonomous / Aerospace
+Pony.ai,Mobility / Autonomous / Aerospace
+WeRide,Mobility / Autonomous / Aerospace
+Momenta,Mobility / Autonomous / Aerospace
+Mobileye,Mobility / Autonomous / Aerospace
+Luminar Technologies,Mobility / Autonomous / Aerospace
+Innoviz,Mobility / Autonomous / Aerospace
+Aeva,Mobility / Autonomous / Aerospace
+Ouster,Mobility / Autonomous / Aerospace
+Comma.ai,Mobility / Autonomous / Aerospace
+Applied Intuition,Mobility / Autonomous / Aerospace
+Helm.ai,Mobility / Autonomous / Aerospace
+Joby Aviation,Mobility / Autonomous / Aerospace
+Archer Aviation,Mobility / Autonomous / Aerospace
+Lilium,Mobility / Autonomous / Aerospace
+Vertical Aerospace,Mobility / Autonomous / Aerospace
+Wisk Aero,Mobility / Autonomous / Aerospace
+Beta Technologies,Mobility / Autonomous / Aerospace
+SpaceX,Mobility / Autonomous / Aerospace
+Blue Origin,Mobility / Autonomous / Aerospace
+Rocket Lab,Mobility / Autonomous / Aerospace
+Relativity Space,Mobility / Autonomous / Aerospace
+Astra,Mobility / Autonomous / Aerospace
+Firefly Aerospace,Mobility / Autonomous / Aerospace
+Planet Labs,Mobility / Autonomous / Aerospace
+Maxar Technologies,Mobility / Autonomous / Aerospace
+Spire Global,Mobility / Autonomous / Aerospace
+Shield AI,Mobility / Autonomous / Aerospace
+Saronic,Mobility / Autonomous / Aerospace
+Boeing,Mobility / Autonomous / Aerospace
+Airbus,Mobility / Autonomous / Aerospace
+Lockheed Martin,Mobility / Autonomous / Aerospace
+Northrop Grumman,Mobility / Autonomous / Aerospace
+Raytheon Technologies,Mobility / Autonomous / Aerospace
+General Dynamics,Mobility / Autonomous / Aerospace
+BAE Systems,Mobility / Autonomous / Aerospace
+Bird,Mobility / Autonomous / Aerospace
+Lime,Mobility / Autonomous / Aerospace
+Tier Mobility,Mobility / Autonomous / Aerospace
+Voi,Mobility / Autonomous / Aerospace
+Ola,Mobility / Autonomous / Aerospace
+Didi Chuxing,Mobility / Autonomous / Aerospace
+Gojek,Mobility / Autonomous / Aerospace
+inDrive,Mobility / Autonomous / Aerospace
+Convoy,Mobility / Autonomous / Aerospace
+Flexport,Mobility / Autonomous / Aerospace
+project44,Mobility / Autonomous / Aerospace
+FourKites,Mobility / Autonomous / Aerospace
+Samsara,Mobility / Autonomous / Aerospace
+KeepTruckin,Mobility / Autonomous / Aerospace
+Motive,Mobility / Autonomous / Aerospace
+Einride,Mobility / Autonomous / Aerospace
+TuSimple,Mobility / Autonomous / Aerospace
+Kodiak Robotics,Mobility / Autonomous / Aerospace
+Plus,Mobility / Autonomous / Aerospace
+Gatik,Mobility / Autonomous / Aerospace
+Binance,Crypto / Web3
+Crypto.com,Crypto / Web3
+OKX,Crypto / Web3
+Bybit,Crypto / Web3
+KuCoin,Crypto / Web3
+Bitfinex,Crypto / Web3
+Bitstamp,Crypto / Web3
+Tether,Crypto / Web3
+Paxos,Crypto / Web3
+Stellar Development Foundation,Crypto / Web3
+ConsenSys,Crypto / Web3
+Alchemy,Crypto / Web3
+Infura,Crypto / Web3
+QuickNode,Crypto / Web3
+Tenderly,Crypto / Web3
+Elliptic,Crypto / Web3
+TRM Labs,Crypto / Web3
+Anchorage Digital,Crypto / Web3
+BitGo,Crypto / Web3
+Copper,Crypto / Web3
+Fordefi,Crypto / Web3
+Ledger,Crypto / Web3
+Trezor,Crypto / Web3
+Uniswap Labs,Crypto / Web3
+Aave,Crypto / Web3
+Compound Labs,Crypto / Web3
+MakerDAO,Crypto / Web3
+OpenSea,Crypto / Web3
+Magic Eden,Crypto / Web3
+Blur,Crypto / Web3
+Polygon Labs,Crypto / Web3
+Solana Labs,Crypto / Web3
+Avalanche,Crypto / Web3
+Aptos Labs,Crypto / Web3
+Mysten Labs,Crypto / Web3
+Chainlink Labs,Crypto / Web3
+The Graph,Crypto / Web3
+Dune Analytics,Crypto / Web3
+Nansen,Crypto / Web3
+Messari,Crypto / Web3
+dYdX,Crypto / Web3
+Yuga Labs,Crypto / Web3
+MoonPay,Crypto / Web3
+Ramp Network,Crypto / Web3
+Transak,Crypto / Web3
+Phantom,Crypto / Web3
+MetaMask,Crypto / Web3
+Rainbow,Crypto / Web3
+Helius,Crypto / Web3
+Goldsky,Crypto / Web3
+Infor,Enterprise Software / IT
+Epicor,Enterprise Software / IT
+IFS,Enterprise Software / IT
+Unit4,Enterprise Software / IT
+Sage Group,Enterprise Software / IT
+Pegasystems,Enterprise Software / IT
+Appian,Enterprise Software / IT
+OutSystems,Enterprise Software / IT
+Mendix,Enterprise Software / IT
+Tibco,Enterprise Software / IT
+Software AG,Enterprise Software / IT
+OpenText,Enterprise Software / IT
+Hyland,Enterprise Software / IT
+Zoho,Enterprise Software / IT
+Nutanix,Enterprise Software / IT
+Veritas Technologies,Enterprise Software / IT
+Commvault,Enterprise Software / IT
+Veeam,Enterprise Software / IT
+Rubrik,Enterprise Software / IT
+Cohesity,Enterprise Software / IT
+Druva,Enterprise Software / IT
+Pure Storage,Enterprise Software / IT
+Hitachi Vantara,Enterprise Software / IT
+Informatica,Enterprise Software / IT
+Talend,Enterprise Software / IT
+SAS Institute,Enterprise Software / IT
+Qlik,Enterprise Software / IT
+Tableau,Enterprise Software / IT
+Sisense,Enterprise Software / IT
+ThoughtSpot,Enterprise Software / IT
+Looker,Enterprise Software / IT
+Alteryx,Enterprise Software / IT
+KNIME,Enterprise Software / IT
+Genesys,Enterprise Software / IT
+NICE,Enterprise Software / IT
+Verint,Enterprise Software / IT
+Five9,Enterprise Software / IT
+Talkdesk,Enterprise Software / IT
+8x8,Enterprise Software / IT
+RingCentral,Enterprise Software / IT
+Vonage,Enterprise Software / IT
+Bandwidth,Enterprise Software / IT
+Nextiva,Enterprise Software / IT
+Dialpad,Enterprise Software / IT
+Aircall,Enterprise Software / IT
+Saviynt,Enterprise Software / IT
+Accenture,IT Services / Consulting
+Deloitte,IT Services / Consulting
+PwC,IT Services / Consulting
+EY,IT Services / Consulting
+KPMG,IT Services / Consulting
+McKinsey & Company,IT Services / Consulting
+Boston Consulting Group,IT Services / Consulting
+Bain & Company,IT Services / Consulting
+Capgemini,IT Services / Consulting
+Cognizant,IT Services / Consulting
+Infosys,IT Services / Consulting
+Tata Consultancy Services,IT Services / Consulting
+Wipro,IT Services / Consulting
+HCLTech,IT Services / Consulting
+Tech Mahindra,IT Services / Consulting
+LTIMindtree,IT Services / Consulting
+Mphasis,IT Services / Consulting
+Persistent Systems,IT Services / Consulting
+Coforge,IT Services / Consulting
+Birlasoft,IT Services / Consulting
+Hexaware Technologies,IT Services / Consulting
+Zensar,IT Services / Consulting
+Atos,IT Services / Consulting
+Sopra Steria,IT Services / Consulting
+T-Systems,IT Services / Consulting
+DXC Technology,IT Services / Consulting
+Unisys,IT Services / Consulting
+NTT Data,IT Services / Consulting
+Hitachi,IT Services / Consulting
+EPAM Systems,IT Services / Consulting
+Globant,IT Services / Consulting
+Endava,IT Services / Consulting
+GlobalLogic,IT Services / Consulting
+Luxoft,IT Services / Consulting
+Softtek,IT Services / Consulting
+ThoughtWorks,IT Services / Consulting
+Slalom,IT Services / Consulting
+West Monroe,IT Services / Consulting
+Booz Allen Hamilton,IT Services / Consulting
+Leidos,IT Services / Consulting
+SAIC,IT Services / Consulting
+CACI International,IT Services / Consulting
+ICF,IT Services / Consulting
+IBM Consulting,IT Services / Consulting
+Kyndryl,IT Services / Consulting
+Genpact,IT Services / Consulting
+WNS Global Services,IT Services / Consulting
+ExlService,IT Services / Consulting
+Firstsource,IT Services / Consulting
+Concentrix,IT Services / Consulting
+Teleperformance,IT Services / Consulting
+Virtusa,IT Services / Consulting
+Mastech Digital,IT Services / Consulting
+Perficient,IT Services / Consulting
+Grid Dynamics,IT Services / Consulting
+Nagarro,IT Services / Consulting
+InfoVision,IT Services / Consulting
+Tiger Analytics,IT Services / Consulting
+Fractal Analytics,IT Services / Consulting
+Mu Sigma,IT Services / Consulting
+LatentView Analytics,IT Services / Consulting
+Quantiphi,IT Services / Consulting
+Tredence,IT Services / Consulting
+ZS Associates,IT Services / Consulting
+JPMorgan Chase,Enterprise (hires SWE/AI)
+Bank of America,Enterprise (hires SWE/AI)
+Citigroup,Enterprise (hires SWE/AI)
+Wells Fargo,Enterprise (hires SWE/AI)
+Goldman Sachs,Enterprise (hires SWE/AI)
+Morgan Stanley,Enterprise (hires SWE/AI)
+Capital One,Enterprise (hires SWE/AI)
+American Express,Enterprise (hires SWE/AI)
+U.S. Bancorp,Enterprise (hires SWE/AI)
+PNC Financial Services,Enterprise (hires SWE/AI)
+Truist Financial,Enterprise (hires SWE/AI)
+BlackRock,Enterprise (hires SWE/AI)
+Vanguard,Enterprise (hires SWE/AI)
+Fidelity Investments,Enterprise (hires SWE/AI)
+Charles Schwab,Enterprise (hires SWE/AI)
+State Street,Enterprise (hires SWE/AI)
+Visa,Enterprise (hires SWE/AI)
+Mastercard,Enterprise (hires SWE/AI)
+Discover Financial Services,Enterprise (hires SWE/AI)
+HSBC,Enterprise (hires SWE/AI)
+Barclays,Enterprise (hires SWE/AI)
+Lloyds Banking Group,Enterprise (hires SWE/AI)
+NatWest Group,Enterprise (hires SWE/AI)
+Standard Chartered,Enterprise (hires SWE/AI)
+Deutsche Bank,Enterprise (hires SWE/AI)
+UBS,Enterprise (hires SWE/AI)
+Credit Suisse,Enterprise (hires SWE/AI)
+BNP Paribas,Enterprise (hires SWE/AI)
+Societe Generale,Enterprise (hires SWE/AI)
+Santander,Enterprise (hires SWE/AI)
+BBVA,Enterprise (hires SWE/AI)
+ING Group,Enterprise (hires SWE/AI)
+Nordea,Enterprise (hires SWE/AI)
+DBS Bank,Enterprise (hires SWE/AI)
+OCBC Bank,Enterprise (hires SWE/AI)
+United Overseas Bank,Enterprise (hires SWE/AI)
+HDFC Bank,Enterprise (hires SWE/AI)
+ICICI Bank,Enterprise (hires SWE/AI)
+Axis Bank,Enterprise (hires SWE/AI)
+State Bank of India,Enterprise (hires SWE/AI)
+Kotak Mahindra Bank,Enterprise (hires SWE/AI)
+Two Sigma,Enterprise (hires SWE/AI)
+Citadel,Enterprise (hires SWE/AI)
+Jane Street,Enterprise (hires SWE/AI)
+Hudson River Trading,Enterprise (hires SWE/AI)
+Jump Trading,Enterprise (hires SWE/AI)
+DRW,Enterprise (hires SWE/AI)
+Optiver,Enterprise (hires SWE/AI)
+IMC Trading,Enterprise (hires SWE/AI)
+Tower Research Capital,Enterprise (hires SWE/AI)
+Five Rings,Enterprise (hires SWE/AI)
+Susquehanna International Group,Enterprise (hires SWE/AI)
+D. E. Shaw,Enterprise (hires SWE/AI)
+Millennium Management,Enterprise (hires SWE/AI)
+Point72,Enterprise (hires SWE/AI)
+Target,Enterprise (hires SWE/AI)
+Costco,Enterprise (hires SWE/AI)
+The Home Depot,Enterprise (hires SWE/AI)
+Lowe's,Enterprise (hires SWE/AI)
+Best Buy,Enterprise (hires SWE/AI)
+Kroger,Enterprise (hires SWE/AI)
+Albertsons,Enterprise (hires SWE/AI)
+The Kroger Co,Enterprise (hires SWE/AI)
+Macy's,Enterprise (hires SWE/AI)
+Nordstrom,Enterprise (hires SWE/AI)
+Gap,Enterprise (hires SWE/AI)
+Nike,Enterprise (hires SWE/AI)
+Adidas,Enterprise (hires SWE/AI)
+Lululemon,Enterprise (hires SWE/AI)
+Procter & Gamble,Enterprise (hires SWE/AI)
+Unilever,Enterprise (hires SWE/AI)
+Nestle,Enterprise (hires SWE/AI)
+PepsiCo,Enterprise (hires SWE/AI)
+Coca-Cola,Enterprise (hires SWE/AI)
+Mondelez International,Enterprise (hires SWE/AI)
+Johnson & Johnson,Enterprise (hires SWE/AI)
+Pfizer,Enterprise (hires SWE/AI)
+Merck,Enterprise (hires SWE/AI)
+AbbVie,Enterprise (hires SWE/AI)
+Eli Lilly,Enterprise (hires SWE/AI)
+Bristol Myers Squibb,Enterprise (hires SWE/AI)
+Novartis,Enterprise (hires SWE/AI)
+Roche,Enterprise (hires SWE/AI)
+AstraZeneca,Enterprise (hires SWE/AI)
+GSK,Enterprise (hires SWE/AI)
+Sanofi,Enterprise (hires SWE/AI)
+Bayer,Enterprise (hires SWE/AI)
+Amgen,Enterprise (hires SWE/AI)
+Gilead Sciences,Enterprise (hires SWE/AI)
+UnitedHealth Group,Enterprise (hires SWE/AI)
+Optum,Enterprise (hires SWE/AI)
+CVS Health,Enterprise (hires SWE/AI)
+Cigna,Enterprise (hires SWE/AI)
+Humana,Enterprise (hires SWE/AI)
+Elevance Health,Enterprise (hires SWE/AI)
+Anthem,Enterprise (hires SWE/AI)
+Kaiser Permanente,Enterprise (hires SWE/AI)
+Centene,Enterprise (hires SWE/AI)
+General Electric,Enterprise (hires SWE/AI)
+GE Aerospace,Enterprise (hires SWE/AI)
+Honeywell,Enterprise (hires SWE/AI)
+3M,Enterprise (hires SWE/AI)
+Emerson Electric,Enterprise (hires SWE/AI)
+Siemens,Enterprise (hires SWE/AI)
+ABB,Enterprise (hires SWE/AI)
+Schneider Electric,Enterprise (hires SWE/AI)
+Bosch,Enterprise (hires SWE/AI)
+Caterpillar,Enterprise (hires SWE/AI)
+Deere & Company,Enterprise (hires SWE/AI)
+Cummins,Enterprise (hires SWE/AI)
+Ford Motor,Enterprise (hires SWE/AI)
+General Motors,Enterprise (hires SWE/AI)
+Stellantis,Enterprise (hires SWE/AI)
+Toyota,Enterprise (hires SWE/AI)
+Volkswagen,Enterprise (hires SWE/AI)
+BMW,Enterprise (hires SWE/AI)
+Mercedes-Benz,Enterprise (hires SWE/AI)
+Hyundai Motor,Enterprise (hires SWE/AI)
+Honda,Enterprise (hires SWE/AI)
+Nissan,Enterprise (hires SWE/AI)
+Volvo,Enterprise (hires SWE/AI)
+Ferrari,Enterprise (hires SWE/AI)
+Porsche,Enterprise (hires SWE/AI)
+ExxonMobil,Enterprise (hires SWE/AI)
+Chevron,Enterprise (hires SWE/AI)
+Shell,Enterprise (hires SWE/AI)
+BP,Enterprise (hires SWE/AI)
+TotalEnergies,Enterprise (hires SWE/AI)
+ConocoPhillips,Enterprise (hires SWE/AI)
+Schlumberger,Enterprise (hires SWE/AI)
+Halliburton,Enterprise (hires SWE/AI)
+Duke Energy,Enterprise (hires SWE/AI)
+NextEra Energy,Enterprise (hires SWE/AI)
+AT&T,Enterprise (hires SWE/AI)
+Verizon,Enterprise (hires SWE/AI)
+T-Mobile,Enterprise (hires SWE/AI)
+Comcast,Enterprise (hires SWE/AI)
+Charter Communications,Enterprise (hires SWE/AI)
+Vodafone,Enterprise (hires SWE/AI)
+Telefonica,Enterprise (hires SWE/AI)
+Orange,Enterprise (hires SWE/AI)
+Deutsche Telekom,Enterprise (hires SWE/AI)
+BT Group,Enterprise (hires SWE/AI)
+Airtel,Enterprise (hires SWE/AI)
+Reliance Jio,Enterprise (hires SWE/AI)
+Disney,Enterprise (hires SWE/AI)
+Warner Bros. Discovery,Enterprise (hires SWE/AI)
+Paramount Global,Enterprise (hires SWE/AI)
+NBCUniversal,Enterprise (hires SWE/AI)
+Fox Corporation,Enterprise (hires SWE/AI)
+FedEx,Enterprise (hires SWE/AI)
+UPS,Enterprise (hires SWE/AI)
+DHL,Enterprise (hires SWE/AI)
+Maersk,Enterprise (hires SWE/AI)
+Delta Air Lines,Enterprise (hires SWE/AI)
+United Airlines,Enterprise (hires SWE/AI)
+American Airlines,Enterprise (hires SWE/AI)
+Southwest Airlines,Enterprise (hires SWE/AI)
+Lufthansa,Enterprise (hires SWE/AI)
+Marriott International,Enterprise (hires SWE/AI)
+Hilton,Enterprise (hires SWE/AI)
+Hyatt Hotels,Enterprise (hires SWE/AI)
+Booking Holdings,Enterprise (hires SWE/AI)
+Expedia Group,Enterprise (hires SWE/AI)
+McDonald's,Enterprise (hires SWE/AI)
+Starbucks,Enterprise (hires SWE/AI)
+Chipotle Mexican Grill,Enterprise (hires SWE/AI)
+Domino's Pizza,Enterprise (hires SWE/AI)
+Yum Brands,Enterprise (hires SWE/AI)
+Thomson Reuters,Enterprise (hires SWE/AI)
+RELX,Enterprise (hires SWE/AI)
+Wolters Kluwer,Enterprise (hires SWE/AI)
+Pearson,Enterprise (hires SWE/AI)
+Liberty Mutual,Enterprise (hires SWE/AI)
+Allstate,Enterprise (hires SWE/AI)
+Progressive,Enterprise (hires SWE/AI)
+State Farm,Enterprise (hires SWE/AI)
+Geico,Enterprise (hires SWE/AI)
+Travelers,Enterprise (hires SWE/AI)
+Chubb,Enterprise (hires SWE/AI)
+AIG,Enterprise (hires SWE/AI)
+Prudential Financial,Enterprise (hires SWE/AI)
+MetLife,Enterprise (hires SWE/AI)
+Aon,Enterprise (hires SWE/AI)
+Marsh McLennan,Enterprise (hires SWE/AI)
+Walmart Global Tech,Enterprise (hires SWE/AI)
+Grammarly,Startup / Unicorn
+Webflow,Startup / Unicorn
+Framer,Startup / Unicorn
+Bubble,Startup / Unicorn
+Remote,Startup / Unicorn
+Oyster HR,Startup / Unicorn
+Navan,Startup / Unicorn
+Airbase,Startup / Unicorn
+Unit,Startup / Unicorn
+Lithic,Startup / Unicorn
+Highnote,Startup / Unicorn
+Instabase,Startup / Unicorn
+Vise,Startup / Unicorn
+Vanta,Startup / Unicorn
+Drata,Startup / Unicorn
+Secureframe,Startup / Unicorn
+Sprinto,Startup / Unicorn
+Front,Startup / Unicorn
+Intercom,Startup / Unicorn
+Crisp,Startup / Unicorn
+Gorgias,Startup / Unicorn
+Kustomer,Startup / Unicorn
+Gladly,Startup / Unicorn
+Pylon,Startup / Unicorn
+Plain,Startup / Unicorn
+Whatfix,Startup / Unicorn
+Userpilot,Startup / Unicorn
+Appcues,Startup / Unicorn
+Chameleon,Startup / Unicorn
+Productboard,Startup / Unicorn
+Aha,Startup / Unicorn
+Slite,Startup / Unicorn
+Slab,Startup / Unicorn
+Tally,Startup / Unicorn
+Typeform,Startup / Unicorn
+Fillout,Startup / Unicorn
+PostHog,Startup / Unicorn
+June,Startup / Unicorn
+Default,Startup / Unicorn
+Clay,Startup / Unicorn
+Instantly,Startup / Unicorn
+Smartlead,Startup / Unicorn
+Attio,Startup / Unicorn
+Folk,Startup / Unicorn
+Pipe,Startup / Unicorn
+Capchase,Startup / Unicorn
+Wayflyer,Startup / Unicorn
+Pomelo,Startup / Unicorn
+Truv,Startup / Unicorn
+Pinwheel,Startup / Unicorn
+Argyle,Startup / Unicorn
+Alloy,Startup / Unicorn
+Persona,Startup / Unicorn
+Sardine,Startup / Unicorn
+Unit21,Startup / Unicorn
+Sift,Startup / Unicorn
+Middesk,Startup / Unicorn
+Mesh,Startup / Unicorn
+Dust,Startup / Unicorn
+Sana,Startup / Unicorn
+Mindtickle,Startup / Unicorn
+Coursera,Startup / Unicorn
+Udemy,Startup / Unicorn
+Udacity,Startup / Unicorn
+edX,Startup / Unicorn
+Duolingo,Startup / Unicorn
+Khan Academy,Startup / Unicorn
+Quizlet,Startup / Unicorn
+Chegg,Startup / Unicorn
+Brilliant,Startup / Unicorn
+Codecademy,Startup / Unicorn
+DataCamp,Startup / Unicorn
+Pluralsight,Startup / Unicorn
+Skillsoft,Startup / Unicorn
+Degreed,Startup / Unicorn
+Outschool,Startup / Unicorn
+ApplyBoard,Startup / Unicorn
+BYJU'S,Startup / Unicorn
+Unacademy,Startup / Unicorn
+Vedantu,Startup / Unicorn
+upGrad,Startup / Unicorn
+PhysicsWallah,Startup / Unicorn
+Eruditus,Startup / Unicorn
+Emeritus,Startup / Unicorn
+GoStudent,Startup / Unicorn
+Guild Education,Startup / Unicorn
+Handshake,Startup / Unicorn
+Mathpix,Startup / Unicorn
+Patreon,Startup / Unicorn
+Substack,Startup / Unicorn
+Ghost,Startup / Unicorn
+Beehiiv,Startup / Unicorn
+Cameo,Startup / Unicorn
+Hopin,Startup / Unicorn
+Whoop,Startup / Unicorn
+Oura,Startup / Unicorn
+Eight Sleep,Startup / Unicorn
+Levels,Startup / Unicorn
+Strava,Startup / Unicorn
+Komoot,Startup / Unicorn
+Peloton,Startup / Unicorn
+Tonal,Startup / Unicorn
+Tempo,Startup / Unicorn
+ShipBob,Startup / Unicorn
+Stord,Startup / Unicorn
+Deliverr,Startup / Unicorn
+Bringg,Startup / Unicorn
+Nuvocargo,Startup / Unicorn
+Routific,Startup / Unicorn
+Pilot,Startup / Unicorn
+Bench,Startup / Unicorn
+Puzzle,Startup / Unicorn
+Wellfound,Startup / Unicorn
+15Five,Startup / Unicorn
+Lucca,Startup / Unicorn
+Personio,Startup / Unicorn
+Factorial,Startup / Unicorn
+HiBob,Startup / Unicorn
+Hofy,Startup / Unicorn
+Vouch,Startup / Unicorn
+Newfront,Startup / Unicorn
+Coalition,Startup / Unicorn
+At-Bay,Startup / Unicorn
+Cowbell,Startup / Unicorn
+Pie Insurance,Startup / Unicorn
+Kin Insurance,Startup / Unicorn
+Branch Insurance,Startup / Unicorn
+Clearcover,Startup / Unicorn
+Tractable,Startup / Unicorn
+Shift Technology,Startup / Unicorn
+Akur8,Startup / Unicorn
+Cape Analytics,Startup / Unicorn
+Hyperscience,Startup / Unicorn
+Sembly,Startup / Unicorn
+Fireflies.ai,Startup / Unicorn
+Otter.ai,Startup / Unicorn
+Read AI,Startup / Unicorn
+Spinach,Startup / Unicorn
+tl;dv,Startup / Unicorn
+Krisp,Startup / Unicorn
+Mutiny,Startup / Unicorn
+Clearbit,Startup / Unicorn
+Common Room,Startup / Unicorn
+Pocus,Startup / Unicorn
+Endgame,Startup / Unicorn
+Hex Technologies,Startup / Unicorn
+Deepnote,Startup / Unicorn
+Mode Analytics,Startup / Unicorn
+Sigma Computing,Startup / Unicorn
+Omni,Startup / Unicorn
+Lightdash,Startup / Unicorn
+Preset,Startup / Unicorn
+Metabase,Startup / Unicorn
+Holistics,Startup / Unicorn
+GoodData,Startup / Unicorn
+Coalesce,Startup / Unicorn
+Y42,Startup / Unicorn
+Mozart Data,Startup / Unicorn
+Booking.com,European Tech
+Mollie,European Tech
+Bunq,European Tech
+Cleo,European Tech
+Thought Machine,European Tech
+Wolt,European Tech
+Glovo,European Tech
+Trade Republic,European Tech
+Scalable Capital,European Tech
+Solarisbank,European Tech
+Raisin,European Tech
+Celonis,European Tech
+Contentful,European Tech
+Commercetools,European Tech
+GetYourGuide,European Tech
+FlixBus,European Tech
+Trivago,European Tech
+HelloFresh,European Tech
+Delivery Hero,European Tech
+About You,European Tech
+Brevo,European Tech
+Mirakl,European Tech
+Contentsquare,European Tech
+Back Market,European Tech
+Alan,European Tech
+Qonto,European Tech
+Spendesk,European Tech
+Swile,European Tech
+PayFit,European Tech
+Nord Security,European Tech
+Relex Solutions,European Tech
+Aiven,European Tech
+Pipedrive,European Tech
+Veriff,European Tech
+Sumup,European Tech
+Pleo,European Tech
+Lunar,European Tech
+Templafy,European Tech
+Trustpilot,European Tech
+Sitecore,European Tech
+Skype,European Tech
+Kahoot,European Tech
+Cognite,European Tech
+Gelato,European Tech
+Northvolt,European Tech
+iZettle,European Tech
+Truecaller,European Tech
+Cazoo,European Tech
+Zego,European Tech
+Marshmallow,European Tech
+Tide,European Tech
+Onfido,European Tech
+ComplyAdvantage,European Tech
+Featurespace,European Tech
+Quantexa,European Tech
+Builder.ai,European Tech
+Genomics England,European Tech
+Benevolent AI,European Tech
+Exscientia,European Tech
+Five AI,European Tech
+Oxbotica,European Tech
+Cera,European Tech
+Babylon Health,European Tech
+Huma,European Tech
+Gousto,European Tech
+Bloom & Wild,European Tech
+Pirelli,European Tech
+Snapdeal,India Tech
+Dunzo,India Tech
+Zepto,India Tech
+BigBasket,India Tech
+Ola Electric,India Tech
+Rapido,India Tech
+Jupiter,India Tech
+BrowserStack,India Tech
+Chargebee,India Tech
+Icertis,India Tech
+Gupshup,India Tech
+Yellow.ai,India Tech
+Haptik,India Tech
+Uniphore,India Tech
+Hasura,India Tech
+Hippo Video,India Tech
+Darwinbox,India Tech
+Spinny,India Tech
+Cars24,India Tech
+CarDekho,India Tech
+Urban Company,India Tech
+Lenskart,India Tech
+Pharmeasy,India Tech
+1mg,India Tech
+Practo,India Tech
+Dream11,India Tech
+MPL,India Tech
+Games24x7,India Tech
+InMobi,India Tech
+Glance,India Tech
+Delhivery,India Tech
+Rivigo,India Tech
+Shadowfax,India Tech
+Udaan,India Tech
+ShareChat,India Tech
+Ninjacart,India Tech
+DeHaat,India Tech
+Cult.fit,India Tech
+Apna,India Tech
+Khatabook,India Tech
+OkCredit,India Tech
+Innovaccer,India Tech
+HealthifyMe,India Tech
+Wingify,India Tech
+Zeta,India Tech
+M2P Fintech,India Tech
+Open Financial,India Tech
+KreditBee,India Tech
+Navi,India Tech
+Turtlemint,India Tech
+Setu,India Tech
+Hike,India Tech
+Capillary Technologies,India Tech
+Vymo,India Tech
+Locus,India Tech
+FarEye,India Tech
+LogiNext,India Tech
+Eka Software,India Tech
+Vahan,India Tech
+Verloop,India Tech
+SirionLabs,India Tech
+Exotel,India Tech
+Knowlaris,India Tech
+Shutterstock,Other Tech
+Getty Images,Other Tech
+Unsplash,Other Tech
+Adobe Stock,Other Tech
+Reddit,Other Tech
+Quora,Other Tech
+Stack Overflow,Other Tech
+Medium,Other Tech
+Nextdoor,Other Tech
+Yelp,Other Tech
+TripAdvisor,Other Tech
+Glassdoor,Other Tech
+Indeed,Other Tech
+LinkedIn,Other Tech
+ZipRecruiter,Other Tech
+Monster,Other Tech
+Upwork,Other Tech
+Fiverr,Other Tech
+Toptal,Other Tech
+Turing,Other Tech
+Andela,Other Tech
+SolarWinds,Other Tech
+ManageEngine,Other Tech
+Trello,Other Tech
+Quip,Other Tech
+Evernote,Other Tech
+Todoist,Other Tech
+Things,Other Tech
+TickTick,Other Tech
+Bear,Other Tech
+Obsidian,Other Tech
+Roam Research,Other Tech
+Logseq,Other Tech
+Craft,Other Tech
+Reflect,Other Tech
+Tana,Other Tech
+Capacities,Other Tech
+Anytype,Other Tech
+Superhuman,Other Tech
+Spark,Other Tech
+Hey,Other Tech
+Missive,Other Tech
+Loop Email,Other Tech
+Shortwave,Other Tech
+Sanebox,Other Tech
+Boomerang,Other Tech
+Mixmax,Other Tech
+Yesware,Other Tech
+Reply.io,Other Tech
+Lemlist,Other Tech
+Woodpecker,Other Tech
+Mailshake,Other Tech
+Close,Other Tech
+Insightly,Other Tech
+Zoho CRM,Other Tech
+Freshsales,Other Tech
+Keap,Other Tech
+ActiveCampaign,Other Tech
+Drip,Other Tech
+ConvertKit,Other Tech
+GetResponse,Other Tech
+AWeber,Other Tech
+Constant Contact,Other Tech
+Campaign Monitor,Other Tech
+Moosend,Other Tech
+Sendinblue,Other Tech
+Airship,Other Tech
+OneSignal,Other Tech
+Leanplum,Other Tech
+CleverTap,Other Tech
+MoEngage,Other Tech
+WebEngage,Other Tech
+Gainsight,Other Tech
+Totango,Other Tech
+ChurnZero,Other Tech
+Catalyst,Other Tech
+Vitally,Other Tech
+Planhat,Other Tech
+Custify,Other Tech
+Userflow,Other Tech
+WalkMe,Other Tech
+Intro.js,Other Tech
+Shepherd,Other Tech
+Hopscotch,Other Tech
+Driver.js,Other Tech
+Boston Dynamics,Robotics / Automation
+Agility Robotics,Robotics / Automation
+Figure AI,Robotics / Automation
+1X Technologies,Robotics / Automation
+Apptronik,Robotics / Automation
+Sanctuary AI,Robotics / Automation
+Covariant,Robotics / Automation
+Dexterity,Robotics / Automation
+Ambi Robotics,Robotics / Automation
+Plus One Robotics,Robotics / Automation
+RightHand Robotics,Robotics / Automation
+Locus Robotics,Robotics / Automation
+6 River Systems,Robotics / Automation
+Fetch Robotics,Robotics / Automation
+GreyOrange,Robotics / Automation
+Geek+,Robotics / Automation
+Berkshire Grey,Robotics / Automation
+Symbotic,Robotics / Automation
+Vecna Robotics,Robotics / Automation
+Exotec,Robotics / Automation
+AutoStore,Robotics / Automation
+Bear Robotics,Robotics / Automation
+Diligent Robotics,Robotics / Automation
+Nimble Robotics,Robotics / Automation
+Realtime Robotics,Robotics / Automation
+Veo Robotics,Robotics / Automation
+Path Robotics,Robotics / Automation
+Bright Machines,Robotics / Automation
+Carbon Robotics,Robotics / Automation
+FarmWise,Robotics / Automation
+Iron Ox,Robotics / Automation
+Bowery Farming,Robotics / Automation
+Plenty,Robotics / Automation
+AeroFarms,Robotics / Automation
+Zipline,Robotics / Automation
+Wing,Robotics / Automation
+Matternet,Robotics / Automation
+Saildrone,Robotics / Automation
+Bedrock Ocean,Robotics / Automation
+Diligent,Robotics / Automation
+Vicarious,Robotics / Automation
+Osaro,Robotics / Automation
+Kindred,Robotics / Automation
+Universal Robots,Robotics / Automation
+Fanuc,Robotics / Automation
+KUKA,Robotics / Automation
+Yaskawa,Robotics / Automation
+ABB Robotics,Robotics / Automation
+Cobalt Robotics,Robotics / Automation
+Knightscope,Robotics / Automation
+Tesla Energy,Climate / Energy Tech
+Sunrun,Climate / Energy Tech
+Sunnova,Climate / Energy Tech
+Enphase Energy,Climate / Energy Tech
+SolarEdge,Climate / Energy Tech
+First Solar,Climate / Energy Tech
+Bloom Energy,Climate / Energy Tech
+ChargePoint,Climate / Energy Tech
+EVgo,Climate / Energy Tech
+Wallbox,Climate / Energy Tech
+QuantumScape,Climate / Energy Tech
+Solid Power,Climate / Energy Tech
+Sila Nanotechnologies,Climate / Energy Tech
+Form Energy,Climate / Energy Tech
+ESS,Climate / Energy Tech
+Ambri,Climate / Energy Tech
+Commonwealth Fusion Systems,Climate / Energy Tech
+TAE Technologies,Climate / Energy Tech
+Helion Energy,Climate / Energy Tech
+Zap Energy,Climate / Energy Tech
+Fervo Energy,Climate / Energy Tech
+Dandelion Energy,Climate / Energy Tech
+Climeworks,Climate / Energy Tech
+Carbon Engineering,Climate / Energy Tech
+Heirloom,Climate / Energy Tech
+CarbonCapture,Climate / Energy Tech
+Charm Industrial,Climate / Energy Tech
+Watershed,Climate / Energy Tech
+Persefoni,Climate / Energy Tech
+Sweep,Climate / Energy Tech
+Plan A,Climate / Energy Tech
+Octopus Energy,Climate / Energy Tech
+Arcadia,Climate / Energy Tech
+David Energy,Climate / Energy Tech
+Span,Climate / Energy Tech
+Lunar Energy,Climate / Energy Tech
+Redwood Materials,Climate / Energy Tech
+Li-Cycle,Climate / Energy Tech
+Ascend Elements,Climate / Energy Tech
+Our Next Energy,Climate / Energy Tech
+Electric Hydrogen,Climate / Energy Tech
+Electric Era,Climate / Energy Tech
+Pachama,Climate / Energy Tech
+Sylvera,Climate / Energy Tech
+Aurora Solar,Climate / Energy Tech
+Palmetto,Climate / Energy Tech
+Base Power,Climate / Energy Tech
+Antora Energy,Climate / Energy Tech
+Zillow,PropTech / Construction Tech
+Redfin,PropTech / Construction Tech
+Compass,PropTech / Construction Tech
+Opendoor,PropTech / Construction Tech
+Offerpad,PropTech / Construction Tech
+CoStar Group,PropTech / Construction Tech
+LoopNet,PropTech / Construction Tech
+PlanGrid,PropTech / Construction Tech
+Autodesk Construction Cloud,PropTech / Construction Tech
+Built Robotics,PropTech / Construction Tech
+Dusty Robotics,PropTech / Construction Tech
+Canvas,PropTech / Construction Tech
+Katerra,PropTech / Construction Tech
+ICON,PropTech / Construction Tech
+Mighty Buildings,PropTech / Construction Tech
+VTS,PropTech / Construction Tech
+Juniper Square,PropTech / Construction Tech
+Cadre,PropTech / Construction Tech
+Fundrise,PropTech / Construction Tech
+Roofstock,PropTech / Construction Tech
+Pacaso,PropTech / Construction Tech
+Divvy Homes,PropTech / Construction Tech
+Side,PropTech / Construction Tech
+Homeward,PropTech / Construction Tech
+Flyhomes,PropTech / Construction Tech
+Orchard,PropTech / Construction Tech
+SmartRent,PropTech / Construction Tech
+Latch,PropTech / Construction Tech
+Matterport,PropTech / Construction Tech
+Doma,PropTech / Construction Tech
+States Title,PropTech / Construction Tech
+Hometap,PropTech / Construction Tech
+Point,PropTech / Construction Tech
+Unison,PropTech / Construction Tech
+Kasa,PropTech / Construction Tech
+Sonder,PropTech / Construction Tech
+Common,PropTech / Construction Tech
+Bungalow,PropTech / Construction Tech
+Bilt,PropTech / Construction Tech
+Tokopedia,Asia Tech (ex-India/China)
+Bukalapak,Asia Tech (ex-India/China)
+Traveloka,Asia Tech (ex-India/China)
+Carsome,Asia Tech (ex-India/China)
+Razer,Asia Tech (ex-India/China)
+Toss,Asia Tech (ex-India/China)
+Karrot,Asia Tech (ex-India/China)
+Baemin,Asia Tech (ex-India/China)
+Yanolja,Asia Tech (ex-India/China)
+SmartNews,Asia Tech (ex-India/China)
+PayPay,Asia Tech (ex-India/China)
+Freee,Asia Tech (ex-India/China)
+Money Forward,Asia Tech (ex-India/China)
+SmartHR,Asia Tech (ex-India/China)
+Sansan,Asia Tech (ex-India/China)
+VNG Corporation,Asia Tech (ex-India/China)
+MoMo,Asia Tech (ex-India/China)
+VNPay,Asia Tech (ex-India/China)
+Tiki,Asia Tech (ex-India/China)
+Zilingo,Asia Tech (ex-India/China)
+PropertyGuru,Asia Tech (ex-India/China)
+Ninja Van,Asia Tech (ex-India/China)
+J&T Express,Asia Tech (ex-India/China)
+Akulaku,Asia Tech (ex-India/China)
+Kredivo,Asia Tech (ex-India/China)
+Xendit,Asia Tech (ex-India/China)
+GCash,Asia Tech (ex-India/China)
+Maya,Asia Tech (ex-India/China)
+PalmPay,Asia Tech (ex-India/China)
+OPay,Asia Tech (ex-India/China)
+Pinduoduo,China Tech
+Kuaishou,China Tech
+Bilibili,China Tech
+Weibo,China Tech
+Oppo,China Tech
+Vivo,China Tech
+OnePlus,China Tech
+Realme,China Tech
+Honor,China Tech
+SenseTime,China Tech
+Megvii,China Tech
+CloudWalk,China Tech
+Yitu,China Tech
+iFlytek,China Tech
+Horizon Robotics,China Tech
+Black Sesame Technologies,China Tech
+Ant Group,China Tech
+WeBank,China Tech
+Lufax,China Tech
+Leapmotor,China Tech
+CATL,China Tech
+Cambricon,China Tech
+Biren Technology,China Tech
+Moore Threads,China Tech
+Zhipu AI,China Tech
+Moonshot AI,China Tech
+MiniMax,China Tech
+Baichuan,China Tech
+01.AI,China Tech
+DeepSeek,China Tech
+Trip.com,China Tech
+Ctrip,China Tech
+Full Truck Alliance,China Tech
+Yuanfudao,China Tech
+Zuoyebang,China Tech
+QCraft,China Tech
+Rappi,LatAm / Africa / MENA Tech
+Cornershop,LatAm / Africa / MENA Tech
+PagSeguro,LatAm / Africa / MENA Tech
+StoneCo,LatAm / Africa / MENA Tech
+EBANX,LatAm / Africa / MENA Tech
+dLocal,LatAm / Africa / MENA Tech
+Clip,LatAm / Africa / MENA Tech
+Conekta,LatAm / Africa / MENA Tech
+Bitso,LatAm / Africa / MENA Tech
+Kavak,LatAm / Africa / MENA Tech
+Loft,LatAm / Africa / MENA Tech
+QuintoAndar,LatAm / Africa / MENA Tech
+Wildlife Studios,LatAm / Africa / MENA Tech
+Loggi,LatAm / Africa / MENA Tech
+NotCo,LatAm / Africa / MENA Tech
+Creditas,LatAm / Africa / MENA Tech
+Nuvei,LatAm / Africa / MENA Tech
+Ualá,LatAm / Africa / MENA Tech
+Belvo,LatAm / Africa / MENA Tech
+Flutterwave,LatAm / Africa / MENA Tech
+Paystack,LatAm / Africa / MENA Tech
+Chipper Cash,LatAm / Africa / MENA Tech
+Interswitch,LatAm / Africa / MENA Tech
+Moniepoint,LatAm / Africa / MENA Tech
+Kuda,LatAm / Africa / MENA Tech
+Wave,LatAm / Africa / MENA Tech
+Jumia,LatAm / Africa / MENA Tech
+Takealot,LatAm / Africa / MENA Tech
+M-KOPA,LatAm / Africa / MENA Tech
+Cellulant,LatAm / Africa / MENA Tech
+Sprig,Startup / Unicorn
+Hex,Data / Analytics / BI
+Modal,AI / ML
+Cribl,Cybersecurity

@@ -1,0 +1,17 @@
+# Allow-list: only the files below are tracked. Everything else stays local:
+# config.yaml (keys, login), run logs and CSVs, saved answers, the bot's Chrome profile.
+/*
+!/.gitignore
+!/LICENSE
+!/*.md
+!/*.py
+!/*.sh
+!/run.bat
+!/requirements.txt
+!/config.example.yaml
+!/ats_companies.json
+!/ats_candidates.txt
+!/companies_hiring_engineering.csv
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,250 @@
+# ============================================================
+# CONFIG TEMPLATE — copy to config.yaml and fill in YOUR values.
+# config.yaml is gitignored (never commit it; it holds your API key & PII).
+#   1) openaiApiKey: your OpenAI key   2) email/password: your LinkedIn login
+#   3) textResume + uploads.resume: paths to your resume
+#   4) personalInfo / experience / eeo: your details
+#   5) jobPreferences.criteria: YOUR fit rubric   6) positions/locations/sources
+# See SETUP.md for the full walkthrough.
+# ============================================================
+
+email: you@example.com
+password: YOUR_LINKEDIN_PASSWORD
+openaiApiKey: sk-REPLACE_WITH_YOUR_OPENAI_API_KEY
+disableAntiLock: false
+# ---- Volume control (ban avoidance) ----
+# LinkedIn throttles heavy submitters ("we limit daily submissions ... apply
+# tomorrow"). Stopping voluntarily below their cap keeps the account usable across a
+# multi-week campaign. Counts REAL submissions recorded today in output.csv, so
+# restarting the script cannot blow past it. 0 = no self-imposed cap.
+dailyApplicationLimit: 30
+# Share of the daily cap any one run may take. Without it the whole cap goes out in
+# a single burst; capacity then returns in that same narrow window a day later, so
+# earlier slots find nothing to do. Four slots x 8 covers a 30/day cap while
+# spreading submissions across the day, which is also the safer shape. 0 = off.
+maxApplicationsPerRun: 8
+# Skip jobs already applied to in earlier runs, without visiting the page.
+skipPreviouslySeenJobs: True
+
+remote: true
+lessthanTenApplicants: false
+newestPostingsFirst: false
+experienceLevel:
+  internship: false
+  entry: true
+  associate: true
+  mid-senior level: false
+  director: false
+  executive: false
+jobTypes:
+  full-time: true
+  contract: false
+  part-time: false
+  temporary: false
+  internship: false
+  other: false
+  volunteer: false
+date:
+  all time: true
+  month: false
+  week: false
+  24 hours: false
+positions:
+- Machine Learning Engineer
+- AI/ML
+- ML
+- Software Engineer
+- Machine Learning Engineer
+- AI Engineer
+- AI Application Engineer
+locations:
+- Remote
+residentStatus: true
+distance: 100
+outputFileDirectory: ./
+sources:
+- indeed
+- remotive
+- remoteok
+- greenhouse
+- lever
+- ashby
+- smartrecruiters
+- recruitee
+- breezy
+resultsWantedPerSearch: 100
+jsonOutputFile: external_jobs.json
+atsCompaniesFile: ats_companies.json
+aiWorkers: 20
+jobFitModel: gpt-4o-mini
+jobPreferences:
+  criteria: |
+    Decide APPLY or SKIP using the candidate's resume (in the user message) as the source of truth.
+
+    DECISION ORDER - evaluate in order; the first rule that says SKIP wins.
+
+    1) REMOTE - the job search ALREADY filters to remote-only listings (LinkedIn's "Remote" workplace type, or the source board's remote flag), so treat the role as remote BY DEFAULT. SKIP only when the description CONTRADICTS that: it says hybrid, "N days in the office", onsite, or requires relocation. Do NOT skip merely because the description is silent about remote work.
+
+    2) GEO-LOCK - HARD REQUIREMENT. The candidate works FROM <YOUR COUNTRY> and cannot relocate. SKIP if the posting limits hiring to a country or region that EXCLUDES it ("Remote (UK)", "remote within Canada", "must be authorized to work in the US", a list of US states, another country's visa requirement). A city or state inside <YOUR COUNTRY> is the HOME market - that is NOT a geo-lock. APPLY when the role is remote-from-anywhere, explicitly includes <YOUR COUNTRY>, or states no location restriction.
+
+    3) SCOPE - HARD REQUIREMENT, checked BEFORE any override. Write this as TIERS OF FIT, naming the role families that ARE the target, not only the exclusions. A loosely written exclusion filters out good roles silently: listing "pre-sales/solutions engineering" here once excluded exactly the customer-facing engineering roles the candidate was strongest in, and gating general software engineering behind "must have an AI component" excluded another category the candidate was a good fit for. State the strongest fit first, then adjacent families, then what genuinely does not fit (wrong discipline, domains needing expertise the candidate lacks, PhD-required research). When a family is a plus rather than a requirement, say so in those words.
+
+    4) STRONG-FIT OVERRIDE - NARROW, and the only thing that may bend rule 5. Applies ONLY when at least TWO of the candidate's demonstrated core specialities are the role's PRIMARY day-to-day responsibilities (not nice-to-haves, not one keyword in a long list). When it applies, tolerate at most 2 years beyond the candidate's experience.
+
+    5) YEARS - SKIP if the role requires materially more experience than the candidate has, or is titled Staff / Principal / Lead / Manager / Director / Head of / VP - unless rule 4 applies AND the gap is within 2 years.
+
+    6) MANAGEMENT - SKIP roles managing direct reports.
+
+    7) HOURS - SKIP roles requiring permanent night shifts, or fixed hours in a timezone far from the candidate's own.
+
+    Otherwise APPLY - including new-grad, associate and entry-level roles. Be decisive; a salary mismatch is NOT a reason to skip.
+
+companyBlacklist:
+- Your Current Employer
+- Teacher
+- Professor
+titleBlacklist:
+  # Seniority genuinely out of range. Matched per whitespace token against the job
+  # card before any AI call, so it is deterministic and free.
+  - Staff
+  - Principal
+  - Director
+  - VP
+  - Head
+  - Chief
+  # Deliberately NOT here: Lead and Manager. A token match cannot tell
+  # "Senior AI Engineer / Technical Lead" from "Engineering Manager"; it dropped 81
+  # jobs on the word "lead" alone. Let the rubric read the description and decide.
+
+posterBlacklist: null
+uploads:
+  resume: /path/to/your_resume.pdf
+checkboxes:
+  driversLicence: true
+  requireVisa: false
+  legallyAuthorized: true
+  certifiedProfessional: false
+  urgentFill: true
+  commute: true
+  remote: true
+  drugTest: true
+  assessment: true
+  securityClearance: false
+  degreeCompleted:
+  - Bachelor's Degree
+  backgroundCheck: true
+# Academic scores. Asked constantly on Indian postings. Without them the generic
+# numeric fallback answers with experience.default, so "What was your Grade/CGPA
+# in Engineering?" came back as the years-of-experience number. Leave a value
+# blank if it does not apply — the bot will not invent one, and will say in the
+# log when a numeric question has no configured answer.
+education:
+  bachelorsCgpa: 8.0
+  bachelorsPercentage: ""
+  tenthPercentage: ""
+  twelfthPercentage: ""
+  mastersCgpa: ""           # blank = no masters degree
+universityGpa: 8.0
+salaryMinimum: 0
+currentSalary: 0
+# ------------ Compensation (currency-aware) ---------------
+# Salary answers are matched to the currency the POSTING uses, so an INR figure never
+# lands in a USD field (2100000 typed into a US salary box reads as $2.1M).
+# Precedence: an explicit marker in the question (CTC / LPA / USD / $ / EUR)
+#          -> the posting's location (home market vs foreign)
+#          -> defaultCurrency.
+# If a currency has no entry under `compensation`, the field is left blank and the AI
+# fallback answers it in that currency rather than copying a number from another one.
+defaultCurrency: INR    # home market: Indian postings + anything whose location is unknown
+foreignCurrency: USD    # used when the posting is clearly outside the home market
+compensation:
+  INR:
+    current: 0
+    expected: 0
+    minimum: 0
+  USD:
+    current: 0
+    expected: 0
+    minimum: 0
+# homeCountryMarkers:   # optional: override the built-in India location markers
+#   - india
+#   - bengaluru
+
+languages:
+  english: Professional
+noticePeriod: 14
+experience:
+  Software Development: 1
+  C++: 3
+  python: 2
+  Java: 1
+  SQL: 1
+  C#: 1
+  Git: 1
+  Machine Learning: 1
+  Engineering: 1
+  Information Technology: 1
+  Natural Language Processing (NLP): 1
+  default: 1
+  itServicesExperience: 1
+  awsExperience: 0
+  machineToolsExperience: 0
+  lidarExperience: 0
+  slamExperience: 0
+  ciCdExperience: 0
+  itExperience: 1
+  tensorflowExperience: 2
+  pytorchExperience: 2
+  machineLearningExperience: 2
+  azureExperience: 0
+  generativeAiExperience: 1
+  currentCompensation: 0
+  expectedCompensation: 0
+  restApisExperience: 0
+  reactJsExperience: 0
+  apiDevelopmentExperience: 1
+  fastApiExperience: 0
+  opencvExperience: 2
+  imageProcessingExperience: 2
+  aiModelsExperience: 2
+  numpyExperience: 2
+  pandasExperience: 2
+  dataManipulationExperience: 0
+  terraformExperience: 0
+  seleniumExperience: 0
+  dataMiningExperience: 0
+  aspNetExperience: 1
+  microservicesExperience: 0
+personalInfo:
+  Pronouns: Mr.
+  First Name: Your
+  Last Name: Name
+  Phone Country Code: India (+91)
+  Mobile Phone Number: '0000000000'
+  Street address: Your street
+  City: Your City
+  State: Your State
+  Zip: '000000'
+  Linkedin: https://www.linkedin.com/in/your-handle/
+  Website: https://github.com/yourhandle
+  MessageToManager: Looking forward to the opportunity.
+eeo:
+  gender: prefer not to say
+  race: prefer not to say
+  veteran: prefer not to say
+  disability: prefer not to say
+  citizenship: prefer not to say
+  clearance: prefer not to say
+evaluateJobFit: true
+textResume: /path/to/your_resume.txt
+debug: true
+enableCompanySizeFilter: false
+companySizeFilter:
+  startup: true
+  small: true
+  medium: true
+  mediumLarge: true
+  large: true
+  veryLarge: true
+  enterprise: true
+  megaCorp: true
